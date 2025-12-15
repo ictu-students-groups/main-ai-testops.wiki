@@ -25,7 +25,7 @@ Trang này là **điểm truy cập trung tâm (single source of truth)** cho **
 
 | Nhóm tài liệu | Mô tả | Link |
 |--------------|------|------|
-| 🗣️ Discussion Conclusions | Kết luận các phiên thảo luận | [View](./requirements/discussions-index.md) |
+| 🗣️ Discussion Conclusions | Kết luận các phiên thảo luận | [View](https://github.com/ictu-students-groups/main-ai-testops/wiki/Discussion-index) |
 | 🌐 Project Vision | Tầm nhìn, mục tiêu, stakeholder | [View](./requirements/project-vision.md) |
 | 📋 Software Requirements | Yêu cầu chức năng & phi chức năng | [View](./requirements/requirements-specification.md) |
 | 👤 Use Case Specification | Đặc tả use case chi tiết | [View](./requirements/use-case-specification.md) |
