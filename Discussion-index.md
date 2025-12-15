@@ -18,7 +18,7 @@ Mỗi loại thảo luận phản ánh **một góc nhìn khác nhau**: ý tư�
 | ID | Loại thảo luận | Mục tiêu | Index |
 |----|---------------|----------|-------|
 | D-01 | 💡 Ideas | Brainstorming ý tưởng | [View](#1--ideas--brainstorming) |
-| D-02 | 📋 Requirements | Thu thập yêu cầu | [View](#2--requirements--stakeholder-input) |
+| D-02 | 📋 Requirements | Thu thập yêu cầu | [View](https://github.com/ictu-students-groups/main-ai-testops/wiki/Requirements-Decisions) |
 | D-03 | 🏗️ Design | Kiến trúc & mô hình | [View](#3--design--system--ai-architecture) |
 | D-04 | 🧪 Data | Dataset & dữ liệu | [View](#4--data--dataset--metadata) |
 | D-05 | 📊 Evaluation | Đánh giá & benchmark | [View](#5--evaluation--metrics--benchmark) |
