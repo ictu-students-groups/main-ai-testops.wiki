@@ -65,3 +65,5 @@
 - Tạo **PR** viết tài liệu `REQUIREMENTS.md`  
 - Ghi log quyết định vào **Wiki**  
   - `docs/decision-log/2025-req-discussion#2.md` → **Done**
+
+*Source Discussion*: https://github.com/ictu-students-groups/main-ai-testops/discussions/1
